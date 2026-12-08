@@ -1,0 +1,830 @@
+[
+  {
+    "library": "bubbles",
+    "title": "Bubbles",
+    "author": "Oscar Capraro",
+    "description": "A collection of simple speech and thought bubbles.",
+    "license": "MIT",
+    "source": "https://libraries.excalidraw.com/libraries/ocapraro/bubbles.excalidrawlib",
+    "file": "bubbles.excalidrawlib",
+    "items": [
+      {
+        "index": 0,
+        "name": "Bubbles 1"
+      },
+      {
+        "index": 1,
+        "name": "Bubbles 2"
+      },
+      {
+        "index": 2,
+        "name": "Bubbles 3"
+      },
+      {
+        "index": 3,
+        "name": "Bubbles 4"
+      }
+    ]
+  },
+  {
+    "library": "data-science",
+    "title": "Data Science logos",
+    "author": "Fares Hasan, Sarhan Samat",
+    "description": "A collection of data science tool icons. Inlcuding: Airflow, Jupyter, Pandas, Numpy, Tensorflow, Scikit-learn, Keras.",
+    "license": "MIT",
+    "source": "https://libraries.excalidraw.com/libraries/farisology/data-science.excalidrawlib",
+    "file": "data-science.excalidrawlib",
+    "items": [
+      {
+        "index": 0,
+        "name": "pandas"
+      },
+      {
+        "index": 1,
+        "name": "Airflow"
+      },
+      {
+        "index": 2,
+        "name": "Scikit"
+      },
+      {
+        "index": 3,
+        "name": "Tensor"
+      },
+      {
+        "index": 4,
+        "name": "K"
+      },
+      {
+        "index": 5,
+        "name": "Jupyter"
+      },
+      {
+        "index": 6,
+        "name": "NumPy"
+      }
+    ]
+  },
+  {
+    "library": "data-viz",
+    "title": "Data Viz",
+    "author": "dbs-sticky",
+    "description": "Collection of charts commonly used in data visualisations.",
+    "license": "MIT",
+    "source": "https://libraries.excalidraw.com/libraries/dbssticky/data-viz.excalidrawlib",
+    "file": "data-viz.excalidrawlib",
+    "items": [
+      {
+        "index": 0,
+        "name": "Bar"
+      },
+      {
+        "index": 1,
+        "name": "Stacked bar"
+      },
+      {
+        "index": 2,
+        "name": "100% stacked bar"
+      },
+      {
+        "index": 3,
+        "name": "Grouped bar"
+      },
+      {
+        "index": 4,
+        "name": "Column"
+      },
+      {
+        "index": 5,
+        "name": "Stacked Column"
+      },
+      {
+        "index": 6,
+        "name": "100% Stacked Column"
+      },
+      {
+        "index": 7,
+        "name": "Grouped Column"
+      },
+      {
+        "index": 8,
+        "name": "Line"
+      },
+      {
+        "index": 9,
+        "name": "Line"
+      },
+      {
+        "index": 10,
+        "name": "Area"
+      },
+      {
+        "index": 11,
+        "name": "Stacked area"
+      },
+      {
+        "index": 12,
+        "name": "100 %Stacked area"
+      },
+      {
+        "index": 13,
+        "name": "ThemeRiver"
+      },
+      {
+        "index": 14,
+        "name": "Scatter"
+      },
+      {
+        "index": 15,
+        "name": "Bubble"
+      },
+      {
+        "index": 16,
+        "name": "Cartiesan heatmap"
+      },
+      {
+        "index": 17,
+        "name": "Calendar heatmap"
+      },
+      {
+        "index": 18,
+        "name": "Tree Map"
+      },
+      {
+        "index": 19,
+        "name": "Waterfall"
+      },
+      {
+        "index": 20,
+        "name": "Dot\\strip plot"
+      },
+      {
+        "index": 21,
+        "name": "Dot (multi-strip) plot"
+      },
+      {
+        "index": 22,
+        "name": "Dot (multi-strip with jitter) plot"
+      },
+      {
+        "index": 23,
+        "name": "Column Histogram"
+      },
+      {
+        "index": 24,
+        "name": "Population pyrimid"
+      },
+      {
+        "index": 25,
+        "name": "Density plot"
+      },
+      {
+        "index": 26,
+        "name": "Box & Whisker"
+      },
+      {
+        "index": 27,
+        "name": "Violin"
+      },
+      {
+        "index": 28,
+        "name": "Pie"
+      },
+      {
+        "index": 29,
+        "name": "Donut"
+      },
+      {
+        "index": 30,
+        "name": "Polar - Area\\Coxcomb (The Florence Night"
+      },
+      {
+        "index": 31,
+        "name": "label 2"
+      }
+    ]
+  },
+  {
+    "library": "emojis",
+    "title": "Emojis",
+    "author": "Anumitha Apollo",
+    "description": "A collection of emojis.",
+    "license": "MIT",
+    "source": "https://libraries.excalidraw.com/libraries/anumithaapollo12/emojis.excalidrawlib",
+    "file": "emojis.excalidrawlib",
+    "items": [
+      {
+        "index": 0,
+        "name": "Emojis 1"
+      },
+      {
+        "index": 1,
+        "name": "Emojis 2"
+      },
+      {
+        "index": 2,
+        "name": "Emojis 3"
+      },
+      {
+        "index": 3,
+        "name": "Emojis 4"
+      },
+      {
+        "index": 4,
+        "name": "Emojis 5"
+      },
+      {
+        "index": 5,
+        "name": "Emojis 6"
+      },
+      {
+        "index": 6,
+        "name": "Emojis 7"
+      },
+      {
+        "index": 7,
+        "name": "Emojis 8"
+      },
+      {
+        "index": 8,
+        "name": "Emojis 9"
+      },
+      {
+        "index": 9,
+        "name": "Emojis 10"
+      },
+      {
+        "index": 10,
+        "name": "Emojis 11"
+      },
+      {
+        "index": 11,
+        "name": "Emojis 12"
+      },
+      {
+        "index": 12,
+        "name": "Emojis 13"
+      },
+      {
+        "index": 13,
+        "name": "Emojis 14"
+      },
+      {
+        "index": 14,
+        "name": "Emojis 15"
+      },
+      {
+        "index": 15,
+        "name": "Emojis 16"
+      },
+      {
+        "index": 16,
+        "name": "Emojis 17"
+      },
+      {
+        "index": 17,
+        "name": "Emojis 18"
+      },
+      {
+        "index": 18,
+        "name": "Emojis 19"
+      },
+      {
+        "index": 19,
+        "name": "z"
+      },
+      {
+        "index": 20,
+        "name": "Emojis 21"
+      },
+      {
+        "index": 21,
+        "name": "Emojis 22"
+      },
+      {
+        "index": 22,
+        "name": "Emojis 23"
+      },
+      {
+        "index": 23,
+        "name": "Emojis 24"
+      },
+      {
+        "index": 24,
+        "name": "Emojis 25"
+      },
+      {
+        "index": 25,
+        "name": "Emojis 26"
+      },
+      {
+        "index": 26,
+        "name": "Emojis 27"
+      },
+      {
+        "index": 27,
+        "name": "Emojis 28"
+      },
+      {
+        "index": 28,
+        "name": "Emojis 29"
+      },
+      {
+        "index": 29,
+        "name": "Emojis 30"
+      },
+      {
+        "index": 30,
+        "name": "Emojis 31"
+      },
+      {
+        "index": 31,
+        "name": "Emojis 32"
+      },
+      {
+        "index": 32,
+        "name": "Emojis 33"
+      },
+      {
+        "index": 33,
+        "name": "Emojis 34"
+      },
+      {
+        "index": 34,
+        "name": "Emojis 35"
+      },
+      {
+        "index": 35,
+        "name": "Emojis 36"
+      },
+      {
+        "index": 36,
+        "name": "Emojis 37"
+      },
+      {
+        "index": 37,
+        "name": "Emojis 38"
+      },
+      {
+        "index": 38,
+        "name": "Emojis 39"
+      },
+      {
+        "index": 39,
+        "name": "Emojis 40"
+      },
+      {
+        "index": 40,
+        "name": "Emojis 41"
+      },
+      {
+        "index": 41,
+        "name": "Emojis 42"
+      },
+      {
+        "index": 42,
+        "name": "Emojis 43"
+      },
+      {
+        "index": 43,
+        "name": "Emojis 44"
+      },
+      {
+        "index": 44,
+        "name": "Emojis 45"
+      },
+      {
+        "index": 45,
+        "name": "z"
+      },
+      {
+        "index": 46,
+        "name": "Emojis 47"
+      },
+      {
+        "index": 47,
+        "name": "Emojis 48"
+      }
+    ]
+  },
+  {
+    "library": "hearts",
+    "title": "Hearts",
+    "author": "dwelle",
+    "description": "Collection of hearts.",
+    "license": "MIT",
+    "source": "https://libraries.excalidraw.com/libraries/dwelle/hearts.excalidrawlib",
+    "file": "hearts.excalidrawlib",
+    "items": [
+      {
+        "index": 0,
+        "name": "Hearts 1"
+      },
+      {
+        "index": 1,
+        "name": "Hearts 2"
+      },
+      {
+        "index": 2,
+        "name": "Hearts 3"
+      },
+      {
+        "index": 3,
+        "name": "Hearts 4"
+      },
+      {
+        "index": 4,
+        "name": "Hearts 5"
+      }
+    ]
+  },
+  {
+    "library": "icons",
+    "title": "Awesome Icons",
+    "author": "ferminrp",
+    "description": "A growing collection of do whatever you want icons.",
+    "license": "MIT",
+    "source": "https://libraries.excalidraw.com/libraries/ferminrp/awesome-icons.excalidrawlib",
+    "file": "icons.excalidrawlib",
+    "items": [
+      {
+        "index": 0,
+        "name": "Menu"
+      },
+      {
+        "index": 1,
+        "name": "Cancel"
+      },
+      {
+        "index": 2,
+        "name": "Search"
+      },
+      {
+        "index": 3,
+        "name": "Delete"
+      },
+      {
+        "index": 4,
+        "name": "Home"
+      },
+      {
+        "index": 5,
+        "name": "Lock"
+      },
+      {
+        "index": 6,
+        "name": "Time"
+      },
+      {
+        "index": 7,
+        "name": "Bookmark"
+      },
+      {
+        "index": 8,
+        "name": "Chart"
+      },
+      {
+        "index": 9,
+        "name": "Work"
+      },
+      {
+        "index": 10,
+        "name": "Calendar"
+      },
+      {
+        "index": 11,
+        "name": "Payment"
+      },
+      {
+        "index": 12,
+        "name": "Balance"
+      },
+      {
+        "index": 13,
+        "name": "User"
+      },
+      {
+        "index": 14,
+        "name": "Users"
+      },
+      {
+        "index": 15,
+        "name": "Alarm"
+      },
+      {
+        "index": 16,
+        "name": "Shopping\nBasket"
+      },
+      {
+        "index": 17,
+        "name": "Location"
+      },
+      {
+        "index": 18,
+        "name": "Navigation"
+      },
+      {
+        "index": 19,
+        "name": "information"
+      },
+      {
+        "index": 20,
+        "name": "Plus"
+      },
+      {
+        "index": 21,
+        "name": "Notifications"
+      },
+      {
+        "index": 22,
+        "name": "email"
+      },
+      {
+        "index": 23,
+        "name": "Tag"
+      }
+    ]
+  },
+  {
+    "library": "r-icons",
+    "title": "R Icons",
+    "author": "Jumping Rivers",
+    "description": "R and RStudio icons.",
+    "license": "MIT",
+    "source": "https://libraries.excalidraw.com/libraries/jumpingrivers/r.excalidrawlib",
+    "file": "r-icons.excalidrawlib",
+    "items": [
+      {
+        "index": 0,
+        "name": "R"
+      },
+      {
+        "index": 1,
+        "name": "R"
+      }
+    ]
+  },
+  {
+    "library": "signs",
+    "title": "some-handdrawn-signs",
+    "author": "Marc",
+    "description": "Some useful handdrawn signs, ugly and imperfect as they should be.",
+    "license": "MIT",
+    "source": "https://libraries.excalidraw.com/libraries/kwirke/some-handdrawn-signs.excalidrawlib",
+    "file": "signs.excalidrawlib",
+    "items": [
+      {
+        "index": 0,
+        "name": "cross"
+      },
+      {
+        "index": 1,
+        "name": "check"
+      }
+    ]
+  },
+  {
+    "library": "stars",
+    "title": "Stars",
+    "author": "Lipis",
+    "description": "Collection of regular stars.",
+    "license": "MIT",
+    "source": "https://libraries.excalidraw.com/libraries/lipis/stars.excalidrawlib",
+    "file": "stars.excalidrawlib",
+    "items": [
+      {
+        "index": 0,
+        "name": "Stars 1"
+      },
+      {
+        "index": 1,
+        "name": "Stars 2"
+      },
+      {
+        "index": 2,
+        "name": "Stars 3"
+      },
+      {
+        "index": 3,
+        "name": "Stars 4"
+      },
+      {
+        "index": 4,
+        "name": "Stars 5"
+      },
+      {
+        "index": 5,
+        "name": "Stars 6"
+      },
+      {
+        "index": 6,
+        "name": "Stars 7"
+      },
+      {
+        "index": 7,
+        "name": "Stars 8"
+      },
+      {
+        "index": 8,
+        "name": "Stars 9"
+      },
+      {
+        "index": 9,
+        "name": "Stars 10"
+      },
+      {
+        "index": 10,
+        "name": "Stars 11"
+      },
+      {
+        "index": 11,
+        "name": "Stars 12"
+      }
+    ]
+  },
+  {
+    "library": "stick-figures",
+    "title": "Stick Figures",
+    "author": "Youri Tjang",
+    "description": "Collection of stick figures.",
+    "license": "MIT",
+    "source": "https://libraries.excalidraw.com/libraries/youritjang/stick-figures.excalidrawlib",
+    "file": "stick-figures.excalidrawlib",
+    "items": [
+      {
+        "index": 0,
+        "name": "Stick man"
+      },
+      {
+        "index": 1,
+        "name": "Moustache man"
+      },
+      {
+        "index": 2,
+        "name": "Girl"
+      },
+      {
+        "index": 3,
+        "name": "Guy"
+      },
+      {
+        "index": 4,
+        "name": "Grandma"
+      },
+      {
+        "index": 5,
+        "name": "Child"
+      },
+      {
+        "index": 6,
+        "name": "Shrug"
+      },
+      {
+        "index": 7,
+        "name": "Happy"
+      },
+      {
+        "index": 8,
+        "name": "Sad"
+      }
+    ]
+  },
+  {
+    "library": "sticky-notes",
+    "title": "Sticky Notes",
+    "author": "ferminrp",
+    "description": "Post its in every color for your design thinking sessions.",
+    "license": "MIT",
+    "source": "https://libraries.excalidraw.com/libraries/ferminrp/post-it.excalidrawlib",
+    "file": "sticky-notes.excalidrawlib",
+    "items": [
+      {
+        "index": 0,
+        "name": "Sticky Notes 1"
+      },
+      {
+        "index": 1,
+        "name": "Sticky Notes 2"
+      },
+      {
+        "index": 2,
+        "name": "Sticky Notes 3"
+      },
+      {
+        "index": 3,
+        "name": "Sticky Notes 4"
+      },
+      {
+        "index": 4,
+        "name": "Sticky Notes 5"
+      },
+      {
+        "index": 5,
+        "name": "Sticky Notes 6"
+      },
+      {
+        "index": 6,
+        "name": "Sticky Notes 7"
+      },
+      {
+        "index": 7,
+        "name": "Sticky Notes 8"
+      },
+      {
+        "index": 8,
+        "name": "Sticky Notes 9"
+      },
+      {
+        "index": 9,
+        "name": "Sticky Notes 10"
+      },
+      {
+        "index": 10,
+        "name": "Sticky Notes 11"
+      },
+      {
+        "index": 11,
+        "name": "Sticky Notes 12"
+      },
+      {
+        "index": 12,
+        "name": "Sticky Notes 13"
+      }
+    ]
+  },
+  {
+    "library": "storytelling",
+    "title": "Storytelling",
+    "author": "drwnio.polyrand.net",
+    "description": "Drawings representing emotions or whatever you want. Perfect to add some fun or stories to your diagrams.",
+    "license": "MIT",
+    "source": "https://libraries.excalidraw.com/libraries/drwnio/storytelling.excalidrawlib",
+    "file": "storytelling.excalidrawlib",
+    "items": [
+      {
+        "index": 0,
+        "name": "Storytelling 1"
+      },
+      {
+        "index": 1,
+        "name": "Storytelling 2"
+      },
+      {
+        "index": 2,
+        "name": "Storytelling 3"
+      },
+      {
+        "index": 3,
+        "name": "Storytelling 4"
+      },
+      {
+        "index": 4,
+        "name": "Storytelling 5"
+      },
+      {
+        "index": 5,
+        "name": "Storytelling 6"
+      },
+      {
+        "index": 6,
+        "name": "Storytelling 7"
+      },
+      {
+        "index": 7,
+        "name": "Storytelling 8"
+      },
+      {
+        "index": 8,
+        "name": "Storytelling 9"
+      },
+      {
+        "index": 9,
+        "name": "Storytelling 10"
+      },
+      {
+        "index": 10,
+        "name": "Storytelling 11"
+      },
+      {
+        "index": 11,
+        "name": "Storytelling 12"
+      },
+      {
+        "index": 12,
+        "name": "Storytelling 13"
+      },
+      {
+        "index": 13,
+        "name": "Storytelling 14"
+      },
+      {
+        "index": 14,
+        "name": "Storytelling 15"
+      },
+      {
+        "index": 15,
+        "name": "Storytelling 16"
+      }
+    ]
+  }
+]
