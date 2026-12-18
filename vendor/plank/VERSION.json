@@ -1,0 +1,13 @@
+{
+  "package": "plank",
+  "version": "0.15.0",
+  "commit": "2462de8cf087d373465b562448e94aedab72e1a5",
+  "dirty": false,
+  "files": [
+    "plank-core.js",
+    "plank.css",
+    "COPYRIGHTS",
+    "LICENSE"
+  ],
+  "syncedAt": "2026-12-15T09:23:32.215Z"
+}
